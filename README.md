@@ -4,7 +4,7 @@ Landing page para **Punto Frío**, empresa especializada en mantenimiento,
 instalación y reparación de aires acondicionados.
 
 ## 🛠️ Tecnologías
-- HTML5 / CSS3 / JavaScript vanilla
+- HTML5 / CSS3 / JavaScript
 - Animaciones CSS (partículas flotantes, glows)
 - Diseño responsive
 
